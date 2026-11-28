@@ -1,0 +1,5837 @@
+{
+ "versione": "0.1.0",
+ "griglia_riferimento": "12 colonne x 12 righe",
+ "archetipi": [
+  {
+   "id": "copertina",
+   "nome": "Copertina",
+   "gruppo": "Struttura",
+   "obiettivo_comunicativo": "Aprire con titolo del progetto, cliente e data",
+   "contenuto": {
+    "elementi": [
+     "titolo",
+     "sottotitolo",
+     "cliente e data",
+     "logo"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "testo-sinistra",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        4,
+        8,
+        3
+       ],
+       "pt": 40,
+       "ancoraggio": "basso"
+      },
+      {
+       "ruolo": "sottotitolo",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        7.3,
+        8,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "cliente-data",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        11,
+        6,
+        1
+       ]
+      },
+      {
+       "ruolo": "logo",
+       "tipo": "immagine",
+       "box": [
+        10,
+        1,
+        3,
+        1.5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "con-immagine",
+     "quando": "c'è un'immagine di copertina adatta",
+     "zone": [
+      {
+       "ruolo": "immagine",
+       "tipo": "immagine",
+       "box_cm": "metà destra della slide, a vivo",
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        4,
+        5.5,
+        3
+       ],
+       "pt": 36,
+       "ancoraggio": "basso"
+      },
+      {
+       "ruolo": "sottotitolo",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        7.3,
+        5.5,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "cliente-data",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        11,
+        5.5,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Niente elementi fissi di piè di pagina",
+    "Titolo in massimo due righe"
+   ]
+  },
+  {
+   "id": "agenda",
+   "nome": "Agenda",
+   "gruppo": "Struttura",
+   "obiettivo_comunicativo": "Anticipare il percorso della presentazione",
+   "contenuto": {
+    "voci": "3-7"
+   },
+   "varianti": [
+    {
+     "id": "elenco",
+     "quando": "fino a 4 voci",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "voci",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        8,
+        7.5
+       ],
+       "pt_suggeriti": 22,
+       "nota": "paragrafi numerati 01, 02… con numero in stile etichetta"
+      }
+     ]
+    },
+    {
+     "id": "due-colonne",
+     "quando": "5-7 voci",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "voci-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        5.6,
+        7.5
+       ]
+      },
+      {
+       "ruolo": "voci-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7,
+        4,
+        5.6,
+        7.5
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Le voci coincidono con i divisori di sezione"
+   ]
+  },
+  {
+   "id": "divisore",
+   "nome": "Divisore di sezione",
+   "gruppo": "Struttura",
+   "obiettivo_comunicativo": "Segnare il passaggio a una nuova parte",
+   "contenuto": {
+    "elementi": [
+     "numero sezione",
+     "titolo sezione",
+     "frase opzionale"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "numero-grande",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "numero",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1,
+        4,
+        2.5,
+        3
+       ],
+       "pt": 72
+      },
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        3.8,
+        4,
+        8.2,
+        3
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "frase",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        3.8,
+        7.3,
+        8.2,
+        1.5
+       ],
+       "opzionale": true
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Sfondo scuro o colore primario per distinguerlo dalle slide di contenuto"
+   ]
+  },
+  {
+   "id": "chiusura",
+   "nome": "Chiusura con contatti",
+   "gruppo": "Struttura",
+   "obiettivo_comunicativo": "Chiudere con riferimenti e contatti",
+   "contenuto": {
+    "elementi": [
+     "frase di chiusura",
+     "nome e ruolo",
+     "contatti",
+     "logo"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "standard",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        3.5,
+        9,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "referente",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        7,
+        6,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "contatti",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        8.3,
+        6,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "logo",
+       "tipo": "immagine",
+       "box": [
+        9.5,
+        10,
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Niente 'Grazie!' come unico testo: frase concreta o prossimo passo"
+   ]
+  },
+  {
+   "id": "situazione-attuale",
+   "nome": "Situazione attuale",
+   "gruppo": "Cliente e contesto",
+   "obiettivo_comunicativo": "Mostrare che abbiamo capito il punto di partenza del cliente",
+   "contenuto": {
+    "elementi": [
+     "2-4 fatti chiave",
+     "eventuali dati"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "testo-immagine",
+     "quando": "prevalenza di testo",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "testo",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        6.5,
+        8
+       ]
+      },
+      {
+       "ruolo": "immagine",
+       "tipo": "immagine",
+       "box": [
+        8.2,
+        4,
+        4.8,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tre-fatti",
+     "quando": "3 fatti distinti",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "fatto-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fatto-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        7.9,
+        3.13,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        5.43,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "fatto-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fatto-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        7.9,
+        3.13,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-3",
+       "tipo": "immagine",
+       "box": [
+        9.57,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "fatto-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fatto-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        7.9,
+        3.13,
+        3.6
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Solo fatti presenti nella scheda dei fatti, con fonte"
+   ]
+  },
+  {
+   "id": "problema",
+   "nome": "Problema",
+   "gruppo": "Cliente e contesto",
+   "obiettivo_comunicativo": "Rendere esplicito il problema da risolvere e il suo costo",
+   "contenuto": {
+    "elementi": [
+     "enunciato del problema",
+     "2-4 cause o effetti",
+     "costo del problema se noto"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "enunciato-cause",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "enunciato",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        4,
+        8.5,
+        2.5
+       ],
+       "pt": 24
+      },
+      {
+       "ruolo": "cause",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        7,
+        8.5,
+        5
+       ]
+      },
+      {
+       "ruolo": "icona",
+       "tipo": "immagine",
+       "box": [
+        10,
+        4,
+        3,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "id": "costo-in-evidenza",
+     "quando": "c'è un numero che quantifica il problema",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1,
+        4.5,
+        5,
+        3
+       ]
+      },
+      {
+       "ruolo": "etichetta-numero",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        7.7,
+        5,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "cause",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        6.8,
+        4.5,
+        6.2,
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Il problema è del cliente, detto con le sue parole quando possibile"
+   ]
+  },
+  {
+   "id": "ping-pong",
+   "nome": "Ping-pong problema-soluzione",
+   "gruppo": "Cliente e contesto",
+   "obiettivo_comunicativo": "Collegare ogni problema alla risposta che proponiamo",
+   "contenuto": {
+    "coppie": "2-4"
+   },
+   "varianti": [
+    {
+     "id": "coppie-2",
+     "quando": "2 coppie problema-soluzione",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-problema",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        3.3,
+        5,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "etichetta-soluzione",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7,
+        3.3,
+        6,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "problema-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4.2,
+        5,
+        3.75
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-1",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        5.78,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        4.2,
+        6,
+        3.75
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        4.2,
+        5.4,
+        3.75
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        8.25,
+        5,
+        3.75
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-2",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        9.82,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        8.25,
+        6,
+        3.75
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        8.25,
+        5.4,
+        3.75
+       ],
+       "ancoraggio": "centro"
+      }
+     ]
+    },
+    {
+     "id": "coppie-3",
+     "quando": "3 coppie problema-soluzione",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-problema",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        3.3,
+        5,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "etichetta-soluzione",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7,
+        3.3,
+        6,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "problema-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4.2,
+        5,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-1",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        5.1,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        4.2,
+        6,
+        2.4
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        4.2,
+        5.4,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        6.9,
+        5,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-2",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        7.8,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        6.9,
+        6,
+        2.4
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        6.9,
+        5.4,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        9.6,
+        5,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-3",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        10.5,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        9.6,
+        6,
+        2.4
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        9.6,
+        5.4,
+        2.4
+       ],
+       "ancoraggio": "centro"
+      }
+     ]
+    },
+    {
+     "id": "coppie-4",
+     "quando": "4 coppie problema-soluzione",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-problema",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        3.3,
+        5,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "etichetta-soluzione",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7,
+        3.3,
+        6,
+        0.7
+       ]
+      },
+      {
+       "ruolo": "problema-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4.2,
+        5,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-1",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        4.76,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        4.2,
+        6,
+        1.73
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        4.2,
+        5.4,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        6.22,
+        5,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-2",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        6.78,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        6.22,
+        6,
+        1.73
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        6.22,
+        5.4,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        8.25,
+        5,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-3",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        8.81,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        8.25,
+        6,
+        1.73
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        8.25,
+        5.4,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "problema-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        10.27,
+        5,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      },
+      {
+       "ruolo": "freccia-4",
+       "tipo": "forma",
+       "forma": "freccia",
+       "colore": "secondario",
+       "box": [
+        6.1,
+        10.83,
+        0.8,
+        0.6
+       ]
+      },
+      {
+       "ruolo": "fondo-soluzione-4",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7,
+        10.27,
+        6,
+        1.73
+       ],
+       "dietro": true
+      },
+      {
+       "ruolo": "soluzione-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.3,
+        10.27,
+        5.4,
+        1.73
+       ],
+       "ancoraggio": "centro"
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Ogni soluzione risponde esattamente al problema sulla stessa riga",
+    "Oltre 4 coppie: due slide"
+   ]
+  },
+  {
+   "id": "obiettivi",
+   "nome": "Obiettivi",
+   "gruppo": "Proposta",
+   "obiettivo_comunicativo": "Mostrare cosa il cliente otterrà, in modo misurabile",
+   "contenuto": {
+    "voci": "2-6",
+    "per_voce": [
+     "icona",
+     "titolo breve",
+     "descrizione max 20 parole"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "colonne-2",
+     "quando": "2 obiettivi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        6.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        7.9,
+        5.2,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        7.5,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        6.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        7.9,
+        5.2,
+        3.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "colonne-3",
+     "quando": "3 obiettivi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        7.9,
+        3.13,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        5.43,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        7.9,
+        3.13,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-3",
+       "tipo": "immagine",
+       "box": [
+        9.57,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        6.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        7.9,
+        3.13,
+        3.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "colonne-4",
+     "quando": "4 obiettivi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        2.7,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        6.5,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        7.9,
+        2.1,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        4.1,
+        4,
+        2.7,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        4.4,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.4,
+        6.5,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.4,
+        7.9,
+        2.1,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4,
+        2.7,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-3",
+       "tipo": "immagine",
+       "box": [
+        7.5,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        6.5,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        7.9,
+        2.1,
+        3.6
+       ]
+      },
+      {
+       "ruolo": "fondo-4",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        10.3,
+        4,
+        2.7,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-4",
+       "tipo": "immagine",
+       "box": [
+        10.6,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "obiettivo-titolo-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.6,
+        6.5,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "obiettivo-testo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.6,
+        7.9,
+        2.1,
+        3.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "griglia-2x3",
+     "quando": "5-6 obiettivi",
+     "nota": "due righe da 3 card alte 3.8 unità, righe 4 e 8.2"
+    }
+   ],
+   "regole": [
+    "Ogni obiettivo misurabile o verificabile",
+    "Icone tutte dello stesso stile"
+   ]
+  },
+  {
+   "id": "strategia",
+   "nome": "Strategia o approccio",
+   "gruppo": "Proposta",
+   "obiettivo_comunicativo": "Spiegare come raggiungeremo gli obiettivi",
+   "contenuto": {
+    "pilastri": "2-4"
+   },
+   "varianti": [
+    {
+     "id": "pilastri-2",
+     "quando": "2 pilastri",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "frase-guida",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        3.2,
+        12,
+        1
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4.6,
+        5.8,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        7.1,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        8.5,
+        5.2,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4.6,
+        5.8,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        7.5,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        7.1,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        8.5,
+        5.2,
+        3.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pilastri-3",
+     "quando": "3 pilastri",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "frase-guida",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        3.2,
+        12,
+        1
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4.6,
+        3.73,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        7.1,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        8.5,
+        3.13,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4.6,
+        3.73,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        5.43,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        7.1,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        8.5,
+        3.13,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4.6,
+        3.73,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-3",
+       "tipo": "immagine",
+       "box": [
+        9.57,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        7.1,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        8.5,
+        3.13,
+        3.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pilastri-4",
+     "quando": "4 pilastri",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "frase-guida",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        3.2,
+        12,
+        1
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4.6,
+        2.7,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-1",
+       "tipo": "immagine",
+       "box": [
+        1.3,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        7.1,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        8.5,
+        2.1,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        4.1,
+        4.6,
+        2.7,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-2",
+       "tipo": "immagine",
+       "box": [
+        4.4,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.4,
+        7.1,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.4,
+        8.5,
+        2.1,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4.6,
+        2.7,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-3",
+       "tipo": "immagine",
+       "box": [
+        7.5,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        7.1,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        8.5,
+        2.1,
+        3.0
+       ]
+      },
+      {
+       "ruolo": "fondo-4",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        10.3,
+        4.6,
+        2.7,
+        7.4
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "icona-4",
+       "tipo": "immagine",
+       "box": [
+        10.6,
+        5.1,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "pilastro-titolo-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.6,
+        7.1,
+        2.1,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "pilastro-testo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.6,
+        8.5,
+        2.1,
+        3.0
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Ogni pilastro collegato ad almeno un obiettivo"
+   ]
+  },
+  {
+   "id": "fasi-timeline",
+   "nome": "Fasi e timeline",
+   "gruppo": "Proposta",
+   "obiettivo_comunicativo": "Mostrare tempi e sequenza del lavoro",
+   "contenuto": {
+    "fasi": "3-6"
+   },
+   "varianti": [
+    {
+     "id": "fasi-3",
+     "quando": "3 fasi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "linea",
+       "tipo": "forma",
+       "forma": "linea",
+       "colore": "primario",
+       "box": [
+        1,
+        5.7,
+        12,
+        0.05
+       ]
+      },
+      {
+       "ruolo": "punto-1",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        8.2,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.1,
+        3.73,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-2",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        5.13,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.13,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        7,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.13,
+        8.2,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.13,
+        9.1,
+        3.73,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-3",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        9.27,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        9.27,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        7,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        9.27,
+        8.2,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.27,
+        9.1,
+        3.73,
+        2.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fasi-4",
+     "quando": "4 fasi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "linea",
+       "tipo": "forma",
+       "forma": "linea",
+       "colore": "primario",
+       "box": [
+        1,
+        5.7,
+        12,
+        0.05
+       ]
+      },
+      {
+       "ruolo": "punto-1",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        8.2,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.1,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-2",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        4.1,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        4.1,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.1,
+        7,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        4.1,
+        8.2,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.1,
+        9.1,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-3",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        7.2,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7.2,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        7,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7.2,
+        8.2,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.1,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-4",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        10.3,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.3,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.3,
+        7,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.3,
+        8.2,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.3,
+        9.1,
+        2.7,
+        2.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fasi-5",
+     "quando": "5 fasi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "linea",
+       "tipo": "forma",
+       "forma": "linea",
+       "colore": "primario",
+       "box": [
+        1,
+        5.7,
+        12,
+        0.05
+       ]
+      },
+      {
+       "ruolo": "punto-1",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7,
+        2.08,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        8.2,
+        2.08,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.1,
+        2.08,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-2",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        3.48,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        3.48,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        3.48,
+        7,
+        2.08,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        3.48,
+        8.2,
+        2.08,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        3.48,
+        9.1,
+        2.08,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-3",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        5.96,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.96,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.96,
+        7,
+        2.08,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.96,
+        8.2,
+        2.08,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.96,
+        9.1,
+        2.08,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-4",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        8.44,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        8.44,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        8.44,
+        7,
+        2.08,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        8.44,
+        8.2,
+        2.08,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        8.44,
+        9.1,
+        2.08,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-5",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        10.92,
+        5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-5",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.92,
+        5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-5",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.92,
+        7,
+        2.08,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-5",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.92,
+        8.2,
+        2.08,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-5",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.92,
+        9.1,
+        2.08,
+        2.8
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Periodi espressi in settimane o mesi coerenti tra fasi",
+    "6 fasi: testi più brevi o due righe"
+   ]
+  },
+  {
+   "id": "confronto-opzioni",
+   "nome": "Confronto tra opzioni",
+   "gruppo": "Proposta",
+   "obiettivo_comunicativo": "Aiutare il cliente a scegliere tra alternative",
+   "contenuto": {
+    "opzioni": "2-3",
+    "per_opzione": [
+     "nome",
+     "cosa include",
+     "per chi è adatta",
+     "eventuale prezzo"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "opzioni-2",
+     "quando": "2 opzioni",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "opzione-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        4.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "opzione-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        5.9,
+        5.2,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "opzione-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        4.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "opzione-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        5.9,
+        5.2,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "evidenza-consigliata",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "primario",
+       "nota": "bordo o fondo sull'opzione consigliata",
+       "opzionale": true
+      }
+     ]
+    },
+    {
+     "id": "opzioni-3",
+     "quando": "3 opzioni",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "opzione-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "opzione-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "opzione-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "opzione-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "opzione-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "opzione-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "evidenza-consigliata",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "primario",
+       "nota": "bordo o fondo sull'opzione consigliata",
+       "opzionale": true
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Stessi criteri in tutte le opzioni, nello stesso ordine"
+   ]
+  },
+  {
+   "id": "impatto",
+   "nome": "Impatto e risultati attesi",
+   "gruppo": "Prova",
+   "obiettivo_comunicativo": "Quantificare il valore per il cliente",
+   "contenuto": {
+    "risultati": "1-4",
+    "per_risultato": [
+     "numero",
+     "cosa misura",
+     "orizzonte temporale",
+     "fonte o ipotesi"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "numero-singolo",
+     "quando": "1 risultato principale",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1,
+        4,
+        7,
+        3.5
+       ],
+       "pt": 88
+      },
+      {
+       "ruolo": "etichetta",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1,
+        7.7,
+        7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "spiegazione",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        8.5,
+        4,
+        4.5,
+        6
+       ]
+      },
+      {
+       "ruolo": "fonte",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1,
+        11.6,
+        12,
+        0.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "numeri-2",
+     "quando": "2 risultati",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        5,
+        5.8,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7.7,
+        5.8,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.3,
+        5.8,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-1",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1.0,
+        11.6,
+        5.8,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        7.2,
+        5,
+        5.8,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        7.7,
+        5.8,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.3,
+        5.8,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-2",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        7.2,
+        11.6,
+        5.8,
+        0.8
+       ],
+       "opzionale": true
+      }
+     ]
+    },
+    {
+     "id": "numeri-3",
+     "quando": "3 risultati",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-1",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1.0,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        5.13,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.13,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-2",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        5.13,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        9.27,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.27,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-3",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        9.27,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      }
+     ]
+    },
+    {
+     "id": "numeri-4",
+     "quando": "4 risultati",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-1",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1.0,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        4.1,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.1,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.1,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-2",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        4.1,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        7.2,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-3",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        7.2,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-4",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        10.3,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.3,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.3,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-4",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        10.3,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Ogni numero con fonte o ipotesi esplicita e orizzonte temporale",
+    "Massimo 4 numeri"
+   ]
+  },
+  {
+   "id": "numeri-chiave",
+   "nome": "Numeri chiave",
+   "gruppo": "Prova",
+   "obiettivo_comunicativo": "Dare credibilità con dati sintetici",
+   "contenuto": {
+    "numeri": "3-6"
+   },
+   "varianti": [
+    {
+     "id": "numeri-3",
+     "quando": "3 numeri",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-1",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1.0,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        5.13,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.13,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-2",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        5.13,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        9.27,
+        5,
+        3.73,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        7.7,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.27,
+        9.3,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-3",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        9.27,
+        11.6,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      }
+     ]
+    },
+    {
+     "id": "numeri-4",
+     "quando": "4 numeri",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-1",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1.0,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        4.1,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.1,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.1,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-2",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        4.1,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        7.2,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-3",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        7.2,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "numero-4",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        10.3,
+        5,
+        2.7,
+        2.5
+       ]
+      },
+      {
+       "ruolo": "etichetta-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.3,
+        7.7,
+        2.7,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "dettaglio-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.3,
+        9.3,
+        2.7,
+        2
+       ]
+      },
+      {
+       "ruolo": "fonte-4",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        10.3,
+        11.6,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      }
+     ]
+    },
+    {
+     "id": "griglia-2x3",
+     "quando": "5-6 numeri",
+     "nota": "due righe da 3, numero 40pt, righe 4 e 8"
+    }
+   ],
+   "regole": [
+    "Numeri arrotondati in modo leggibile, unità sempre indicata"
+   ]
+  },
+  {
+   "id": "caso-studio",
+   "nome": "Caso di studio",
+   "gruppo": "Prova",
+   "obiettivo_comunicativo": "Dimostrare con un caso reale simile",
+   "contenuto": {
+    "elementi": [
+     "cliente o settore",
+     "sfida",
+     "soluzione",
+     "risultati"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "tre-colonne",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "logo-cliente",
+       "tipo": "immagine",
+       "box": [
+        10.5,
+        1,
+        2.5,
+        1.5
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-caso-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-caso-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-caso-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-caso-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-caso-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-caso-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        5.9,
+        3.13,
+        5.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "risultato-in-evidenza",
+     "quando": "un risultato numerico forte",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "racconto",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        6.5,
+        8
+       ]
+      },
+      {
+       "ruolo": "numero",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        8.2,
+        4.5,
+        4.8,
+        3
+       ]
+      },
+      {
+       "ruolo": "etichetta-numero",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        8.2,
+        7.6,
+        4.8,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Solo casi reali presenti nel materiale fornito"
+   ]
+  },
+  {
+   "id": "testimonianza",
+   "nome": "Testimonianza o citazione",
+   "gruppo": "Prova",
+   "obiettivo_comunicativo": "Far parlare un cliente o una fonte autorevole",
+   "contenuto": {
+    "elementi": [
+     "citazione max 35 parole",
+     "autore",
+     "ruolo e azienda"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "citazione-grande",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "virgolette",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1,
+        2,
+        2,
+        2
+       ],
+       "pt": 96,
+       "testo": "«"
+      },
+      {
+       "ruolo": "citazione",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        2,
+        4,
+        9.5,
+        4.5
+       ],
+       "pt": 26
+      },
+      {
+       "ruolo": "autore",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        2,
+        9,
+        9.5,
+        0.8
+       ]
+      },
+      {
+       "ruolo": "ruolo-autore",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        2,
+        9.8,
+        9.5,
+        1
+       ]
+      },
+      {
+       "ruolo": "foto",
+       "tipo": "immagine",
+       "box": [
+        10.5,
+        9,
+        1.5,
+        1.5
+       ],
+       "opzionale": true
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Citazione testuale e verificabile nelle fonti"
+   ]
+  },
+  {
+   "id": "presentazione-agenzia",
+   "nome": "Presentazione dell'agenzia",
+   "gruppo": "Chi siamo",
+   "obiettivo_comunicativo": "Dire chi siamo e perché fidarsi",
+   "contenuto": {
+    "elementi": [
+     "frase di posizionamento",
+     "2-4 numeri",
+     "immagine"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "testo-numeri",
+     "quando": "standard",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "testo",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        6,
+        4
+       ]
+      },
+      {
+       "ruolo": "immagine",
+       "tipo": "immagine",
+       "box": [
+        7.5,
+        4,
+        5.5,
+        4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1.0,
+        9.6,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        12.3,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        5.13,
+        9.6,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        12.3,
+        3.73,
+        1.5
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        9.27,
+        9.6,
+        3.73,
+        2
+       ]
+      },
+      {
+       "ruolo": "etichetta-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        12.3,
+        3.73,
+        1.5
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Numeri aggiornati e presenti nel contesto aziendale raccolto dallo Starter"
+   ]
+  },
+  {
+   "id": "team",
+   "nome": "Team",
+   "gruppo": "Chi siamo",
+   "obiettivo_comunicativo": "Presentare le persone che seguiranno il cliente",
+   "contenuto": {
+    "persone": "2-6",
+    "per_persona": [
+     "foto",
+     "nome",
+     "ruolo nel progetto"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "persone-2",
+     "quando": "2 persone",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "foto-1",
+       "tipo": "immagine",
+       "box": [
+        1.0,
+        4,
+        5.8,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        8.8,
+        5.8,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.9,
+        5.8,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-2",
+       "tipo": "immagine",
+       "box": [
+        7.2,
+        4,
+        5.8,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        8.8,
+        5.8,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.9,
+        5.8,
+        1.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "persone-3",
+     "quando": "3 persone",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "foto-1",
+       "tipo": "immagine",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        8.8,
+        3.73,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.9,
+        3.73,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-2",
+       "tipo": "immagine",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        8.8,
+        3.73,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.13,
+        9.9,
+        3.73,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-3",
+       "tipo": "immagine",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        8.8,
+        3.73,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.27,
+        9.9,
+        3.73,
+        1.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "persone-4",
+     "quando": "4 persone",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "foto-1",
+       "tipo": "immagine",
+       "box": [
+        1.0,
+        4,
+        2.7,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        8.8,
+        2.7,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        9.9,
+        2.7,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-2",
+       "tipo": "immagine",
+       "box": [
+        4.1,
+        4,
+        2.7,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.1,
+        8.8,
+        2.7,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.1,
+        9.9,
+        2.7,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-3",
+       "tipo": "immagine",
+       "box": [
+        7.2,
+        4,
+        2.7,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        8.8,
+        2.7,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        9.9,
+        2.7,
+        1.8
+       ]
+      },
+      {
+       "ruolo": "foto-4",
+       "tipo": "immagine",
+       "box": [
+        10.3,
+        4,
+        2.7,
+        4.5
+       ],
+       "adatta": "riempi"
+      },
+      {
+       "ruolo": "nome-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.3,
+        8.8,
+        2.7,
+        1
+       ]
+      },
+      {
+       "ruolo": "ruolo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.3,
+        9.9,
+        2.7,
+        1.8
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Ruolo nel progetto, non titolo aziendale generico"
+   ]
+  },
+  {
+   "id": "investimento",
+   "nome": "Investimento",
+   "gruppo": "Chiusura commerciale",
+   "obiettivo_comunicativo": "Presentare il costo in relazione al valore",
+   "contenuto": {
+    "opzioni": "1-3",
+    "per_opzione": [
+     "nome",
+     "prezzo",
+     "cosa include",
+     "condizioni"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "offerta-singola",
+     "quando": "1 opzione",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "prezzo",
+       "tipo": "testo",
+       "stile": "numero",
+       "box": [
+        1,
+        4,
+        5.5,
+        3
+       ]
+      },
+      {
+       "ruolo": "periodo",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1,
+        7.1,
+        5.5,
+        0.8
+       ]
+      },
+      {
+       "ruolo": "incluso",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7,
+        4,
+        6,
+        6.5
+       ]
+      },
+      {
+       "ruolo": "condizioni",
+       "tipo": "testo",
+       "stile": "nota",
+       "box": [
+        1,
+        11,
+        12,
+        1.2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "opzioni-2",
+     "quando": "2 opzioni",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "offerta-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        4.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "offerta-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        5.9,
+        5.2,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        7.2,
+        4,
+        5.8,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "offerta-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.5,
+        4.5,
+        5.2,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "offerta-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.5,
+        5.9,
+        5.2,
+        5.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "opzioni-3",
+     "quando": "3 opzioni",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "fondo-1",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        1.0,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "offerta-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.3,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "offerta-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.3,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-2",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        5.13,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "offerta-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.43,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "offerta-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.43,
+        5.9,
+        3.13,
+        5.6
+       ]
+      },
+      {
+       "ruolo": "fondo-3",
+       "tipo": "forma",
+       "forma": "rettangolo_arrotondato",
+       "colore": "neutro",
+       "box": [
+        9.27,
+        4,
+        3.73,
+        8
+       ],
+       "dietro": true,
+       "opzionale": true
+      },
+      {
+       "ruolo": "offerta-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.57,
+        4.5,
+        3.13,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "offerta-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.57,
+        5.9,
+        3.13,
+        5.6
+       ]
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Prezzi solo da fonti o indicazioni dell'utente",
+    "Condizioni sempre esplicite"
+   ]
+  },
+  {
+   "id": "prossimi-passi",
+   "nome": "Prossimi passi",
+   "gruppo": "Chiusura commerciale",
+   "obiettivo_comunicativo": "Rendere chiaro cosa succede dopo e chi fa cosa",
+   "contenuto": {
+    "passi": "2-5",
+    "per_passo": [
+     "azione",
+     "chi",
+     "quando"
+    ]
+   },
+   "varianti": [
+    {
+     "id": "passi-3",
+     "quando": "3 passi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "linea",
+       "tipo": "forma",
+       "forma": "linea",
+       "colore": "primario",
+       "box": [
+        1,
+        5.2,
+        12,
+        0.05
+       ]
+      },
+      {
+       "ruolo": "punto-1",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        1.0,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        6.5,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        7.7,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        8.6,
+        3.73,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-2",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        5.13,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.13,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        5.13,
+        6.5,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        5.13,
+        7.7,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        5.13,
+        8.6,
+        3.73,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-3",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        9.27,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        9.27,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        9.27,
+        6.5,
+        3.73,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        9.27,
+        7.7,
+        3.73,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        9.27,
+        8.6,
+        3.73,
+        2.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "passi-4",
+     "quando": "4 passi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "linea",
+       "tipo": "forma",
+       "forma": "linea",
+       "colore": "primario",
+       "box": [
+        1,
+        5.2,
+        12,
+        0.05
+       ]
+      },
+      {
+       "ruolo": "punto-1",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        1.0,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-1",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        1.0,
+        6.5,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-1",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        1.0,
+        7.7,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-1",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1.0,
+        8.6,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-2",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        4.1,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        4.1,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-2",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        4.1,
+        6.5,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-2",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        4.1,
+        7.7,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-2",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        4.1,
+        8.6,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-3",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        7.2,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7.2,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-3",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        7.2,
+        6.5,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-3",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        7.2,
+        7.7,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-3",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        7.2,
+        8.6,
+        2.7,
+        2.8
+       ]
+      },
+      {
+       "ruolo": "punto-4",
+       "tipo": "forma",
+       "forma": "ellisse",
+       "colore": "primario",
+       "box": [
+        10.3,
+        4.5,
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "ruolo": "numero-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.3,
+        4.5,
+        1.4,
+        1.4
+       ],
+       "proporzione": "quadrato",
+       "allineamento": "centro",
+       "ancoraggio": "centro",
+       "colore": "testo_chiaro"
+      },
+      {
+       "ruolo": "fase-titolo-4",
+       "tipo": "testo",
+       "stile": "sottotitolo",
+       "box": [
+        10.3,
+        6.5,
+        2.7,
+        1.2
+       ]
+      },
+      {
+       "ruolo": "fase-periodo-4",
+       "tipo": "testo",
+       "stile": "etichetta",
+       "box": [
+        10.3,
+        7.7,
+        2.7,
+        0.8
+       ],
+       "opzionale": true
+      },
+      {
+       "ruolo": "fase-testo-4",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        10.3,
+        8.6,
+        2.7,
+        2.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "elenco",
+     "quando": "2 o 5 passi",
+     "zone": [
+      {
+       "ruolo": "titolo",
+       "tipo": "testo",
+       "stile": "titolo",
+       "box": [
+        1,
+        1,
+        12,
+        2
+       ]
+      },
+      {
+       "ruolo": "passi",
+       "tipo": "testo",
+       "stile": "corpo",
+       "box": [
+        1,
+        4,
+        9,
+        8
+       ],
+       "nota": "paragrafi numerati con chi e quando"
+      }
+     ]
+    }
+   ],
+   "regole": [
+    "Ogni passo ha un responsabile e una data o un tempo"
+   ]
+  }
+ ]
+}

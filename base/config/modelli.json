@@ -1,0 +1,20 @@
+{
+  "nota": "Nomi generici: i modelli più recenti di ogni famiglia vengono usati automaticamente.",
+  "agenti": {
+    "analista-fonti":        {"principale": "sonnet", "riserva": "haiku"},
+    "stratega-narrativo":    {"principale": "opus",   "riserva": "sonnet"},
+    "copywriter":            {"principale": "opus",   "riserva": "sonnet"},
+    "revisore-copy":         {"principale": "sonnet", "riserva": "haiku"},
+    "art-director":          {"principale": "opus",   "riserva": "sonnet"},
+    "controllore-visivo":    {"principale": "sonnet", "riserva": "haiku"},
+    "osservatore":           {"principale": "sonnet", "riserva": "haiku"},
+    "manutentore-regole":    {"principale": "sonnet", "riserva": "haiku"},
+    "proponente":            {"principale": "sonnet", "riserva": "haiku"},
+    "scettico":              {"principale": "sonnet", "riserva": "haiku"},
+    "custode-coerenza":      {"principale": "sonnet", "riserva": "haiku"},
+    "valutatore-commerciale":{"principale": "opus",   "riserva": "sonnet"},
+    "anti-ripetizioni":      {"principale": "sonnet", "riserva": "haiku"},
+    "moderatore":            {"principale": "sonnet", "riserva": "haiku"},
+    "operatore-routine":     {"principale": "haiku",  "riserva": "sonnet"}
+  }
+}

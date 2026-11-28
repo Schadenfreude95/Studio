@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(python base/script/*)",
+      "Bash(python3 base/script/*)"
+    ]
+  }
+}

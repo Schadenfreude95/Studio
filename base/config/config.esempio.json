@@ -1,0 +1,24 @@
+{
+  "versione_sistema": "0.1.0",
+  "modalita": "personale",
+  "utente": {"nome": "", "slack_id": ""},
+  "amministratori": [{"nome": "", "slack_id": ""}],
+  "sistema_operativo": "mac",
+  "percorsi": {
+    "radice_sistema": "",
+    "destinazione_pptx": "",
+    "cartelle_monitorate": []
+  },
+  "aggiornamenti": {"tipo": "github", "sorgente": ""},
+  "connettori": {"notion": true, "slack": true, "google_drive": true},
+  "brand_predefinito": {"brand": "", "variante": ""},
+  "dibattito": {"giri_massimi": 2, "proposte_per_sessione": 5},
+  "pianificazione": {
+    "ottimizzazione": {"ora": "09:00"},
+    "auto_miglioramento": {"giorni": ["lun", "mer"], "ora": "10:00"},
+    "intervallo_controllo_minuti": 30,
+    "rinvio_dopo_limite_ore": 3
+  },
+  "monitoraggio": {"giorni_inattivita_per_chiusura": 2},
+  "qualita": {"cicli_correzione_massimi": 2}
+}

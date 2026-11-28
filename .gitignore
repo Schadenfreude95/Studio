@@ -1,0 +1,6 @@
+# La zona appresa appartiene a ogni installazione: non va nel repository della base.
+appreso/**
+!appreso/**/
+!appreso/**/.gitkeep
+__pycache__/
+*.tmp
